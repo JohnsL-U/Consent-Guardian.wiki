@@ -1,4 +1,4 @@
 - [🏠 Home](Home)
 - [📋 Main Tasks](Main-Tasks)
 - [🗒️ Requirements](Requirements)
-- [📱 Scenarios and Mock‐Ups](Scenarios-and-Mock‐Ups)
+- [📱 Mock‐Ups](Mock‐Ups)
