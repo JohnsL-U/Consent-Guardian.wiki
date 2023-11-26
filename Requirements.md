@@ -12,8 +12,7 @@ This SRS document outlines the software requirements for ConsentGuardian
 
 `FR1.2` **Analysis Results Display**: The system shall display the privacy and fairness scores, along with a summary of the analysis.
 
-`FR1.3` **User Feedback Mechanism**: There should be functionality for users to provide feedback on the analysis.
-
+`FR1.3` **User Questions**: There should be functionality for users to ask custom questions to the LLM about the uploaded document.
 ### 2.2 Analysis Engine
 
 `FR2.1` **Document Parsing**: The system shall extract text from submitted documents and preprocess it for analysis.
