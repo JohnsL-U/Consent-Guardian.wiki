@@ -22,14 +22,6 @@ This SRS document outlines the software requirements for ConsentGuardian
 
 `FR2.3` **Summary Generation**: The system shall create a user-friendly summary of the ToS highlighting key points related to privacy and fairness.
 
-### 2.3 Account Management
-
-`FR3.1` **User Registration**: Users can create an account with email verification.
-
-`FR3.2` **User Authentication**: The system shall authenticate users through a secure login process.
-
-`FR3.3` **Password Recovery**: There must be a mechanism for password recovery.
-
 ## 3. Non-Functional Requirements
 
 ### 3.1 Performance
@@ -38,13 +30,7 @@ This SRS document outlines the software requirements for ConsentGuardian
 
 `NFR1.2` **Scalability**: The system must be able to scale to support a number of concurrent users.
 
-### 3.2 Security
-
-`NFR2.1` **Data Encryption**: All user data shall be encrypted in transit and at rest.
-
-`NFR2.2` **Compliance**: The system will comply with GDPR, CCPA, and other relevant data protection regulations.
-
-### 3.3 Usability
+### 3.2 Usability
 
 `NFR3.1` **Internationalization**: The system should support English.
 
