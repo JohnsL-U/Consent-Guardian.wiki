@@ -21,6 +21,8 @@ This SRS document outlines the software requirements for ConsentGuardian
 
 `FR2.3` **Summary Generation**: The system shall create a user-friendly summary of the ToS highlighting key points related to privacy and fairness.
 
+`FR2.4` **Question Answering**: The system shall answer questions input by the user about the uploaded ToS document.
+
 ## 3. Non-Functional Requirements
 
 ### 3.1 Performance
