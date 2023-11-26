@@ -8,7 +8,7 @@ Bringing clarity to digital agreements, promoting transparency and empowering us
 
 ## Features
 
-- **Automated ToS Analysis:** Quick and thorough analysis of ToS documents using state-of-the-art natural language processing.
+- **Ask Questions:** Answers to your questions regarding your ToS documents.
 - **Privacy and Fairness Ratings:** Objective ratings to help users understand how their data will be treated.
 - **User-Friendly Summaries:** Transforming lengthy legal text into concise, understandable summaries.
 
