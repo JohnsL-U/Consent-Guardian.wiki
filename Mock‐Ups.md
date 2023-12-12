@@ -1,3 +1,4 @@
 ## Architecture
 
-![CG-Arc (1)](https://github.com/JohnsL-U/Consent-Guardian/assets/93824716/890484c1-8287-4e57-abd9-f0fec48f69e5)
+
+![CG-Architecture2](https://github.com/JohnsL-U/Consent-Guardian/assets/93824716/5a5c2492-dedd-4ff3-b04f-6de6520a8f85)
