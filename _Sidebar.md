@@ -1,4 +1,5 @@
 - [🏠 Home](Home)
 - [📋 Main Tasks](Main-Tasks)
 - [🗒️ Requirements](Requirements)
-- [📱 Mock‐Ups](Mock‐Ups)
+- [🗺️ Cloud Architecture](Cloud-Architecture)
+- [📊 Reports](Reports)
