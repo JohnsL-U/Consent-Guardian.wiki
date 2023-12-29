@@ -1,43 +1,26 @@
 # Software Requirements Specification (SRS) for ConsentGuardian
 
-## 1. Introduction
+## Functional Requirements
 
-This SRS document outlines the software requirements for ConsentGuardian
+### User Interface
+- **FR1.1 Document Submission**: The app allows users to submit ToS documents in formats including PDF, HTML, and TXT.
+- **FR1.2 Chatbot Interaction**: Users can interact with a chatbot for inquiries about the document's content.
+- **FR1.3 User Feedback Mechanism**: There should be functionality for users to provide feedback on the analysis.
+- **FR1.4 Reprocessing on Negative Feedback**: The system shall offer the functionality to reprocess the document if the user provides negative feedback on the initial analysis.
 
-## 2. Functional Requirements
+### Analysis Engine
+- **FR2.1 Document Parsing and Reading**: The system extracts and reads text from uploaded documents for analysis.
+- **FR2.2 Summary Generation**: The application generates concise summaries of the documents, focusing on key points.
+- **FR2.3 Chatbot Responses**: The system provides responses to user queries based on the document's content.
 
-### 2.1 User Interface
+## Non-Functional Requirements
 
-`FR1.1` **Document Submission**: Users must be able to submit ToS documents in various formats (PDF, HTML, TXT).
+### Performance
+- **NFR1.1 Response Time**: The system aims to provide chatbot responses and document analysis within a reasonable time frame, not exceeding 20 seconds.
+- **NFR1.2 Scalability**: The application is designed to accommodate a significant number of concurrent users.
 
-`FR1.2` **Analysis Results Display**: The system shall display the privacy and fairness scores, along with a summary of the analysis.
-
-`FR1.3` **User Questions**: There should be functionality for users to ask custom questions to the LLM about the uploaded document.
-### 2.2 Analysis Engine
-
-`FR2.1` **Document Parsing**: The system shall extract text from submitted documents and preprocess it for analysis.
-
-`FR2.2` **Criteria-Based Scoring**: The application must analyze the text and score the ToS based on predefined privacy and fairness criteria.
-
-`FR2.3` **Summary Generation**: The system shall create a user-friendly summary of the ToS highlighting key points related to privacy and fairness.
-
-`FR2.4` **Question Answering**: The system shall answer questions input by the user about the uploaded ToS document.
-
-## 3. Non-Functional Requirements
-
-### 3.1 Performance
-
-`NFR1.1` **Response Time**: The system shall provide analysis results within a reasonable time frame, not exceeding 60 seconds.
-
-`NFR1.2` **Scalability**: The system must be able to scale to support a number of concurrent users.
-
-### 3.2 Usability
-
-`NFR3.1` **Internationalization**: The system should support English.
-
-`NFR3.2` **Documentation**: Comprehensive user documentation shall be provided.
-
-
+### Usability
+- **NFR3.1 User-Friendly Interface**: The system prioritizes a user-friendly interface for easy navigation and interaction.
+- **NFR3.2 Documentation and Guidance**: Comprehensive user documentation and guidance are provided, including how to use the chatbot and upload documents.
 
 ---
-
